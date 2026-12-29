@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referências · canal Broli</title>
+<meta name="description" content="Vídeos de cerâmica fria que servem de referência para o canal Broli, com o que copiar de cada um e como ele começa.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4f1;--surface:#fff;--ink:#2a2226;--muted:#7c7277;--line:#ece7e2;--wine:#4a2531;--wine-soft:#f5ecea;--gold:#ad8e68;--gold-soft:#f3eee6;--petrol:#2f5a63}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--wine);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.topo{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:22px 0 8px}
+.marca{font-size:13px;letter-spacing:.02em;opacity:.8}
+.voltar{font-size:14px;text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:9px 14px;border-radius:999px}
+.voltar:hover{background:rgba(255,255,255,.2)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:10px 0 8px;font-weight:600}
+.sub{margin:0 0 18px;max-width:62ch;opacity:.85}
+nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 18px;scrollbar-width:none}
+nav button{flex:none;font:inherit;font-size:14px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.3);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+nav button[aria-pressed=true]{background:#fff;color:var(--wine);border-color:#fff;font-weight:600}
+nav button:focus-visible,.card:focus-visible,.x:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{padding:26px 0 60px}
+.intro{margin:0 0 18px;color:var(--muted);max-width:70ch}
+.dia{margin:26px 0 10px;font-size:15px;font-weight:600;color:var(--wine);display:flex;gap:10px;align-items:baseline}
+.dia small{font-weight:400;color:var(--muted)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
+.card{display:block;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;padding:0;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(42,34,38,.12)}
+.capa{position:relative;aspect-ratio:16/9;background:#1d1719}
+.capa img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;inset:0;margin:auto;width:50px;height:50px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center}
+.play::after{content:'';border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.card:hover .play{background:#c4302b}
+.tag{position:absolute;left:8px;top:8px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.7);padding:3px 8px;border-radius:6px}
+.tag.s{background:var(--petrol)}
+.vx{position:absolute;right:8px;top:8px;font-size:12px;font-weight:700;color:var(--wine);background:var(--gold-soft);padding:3px 8px;border-radius:6px}
+.corpo{padding:11px 13px 13px}
+.corpo b{display:block;font-size:14px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.corpo small{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.corpo .pega{display:block;margin-top:7px;font-size:13px;color:var(--wine);line-height:1.45}
+dialog{border:0;padding:0;border-radius:18px;width:min(720px,96vw);max-height:94vh;background:var(--surface);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(29,23,25,.72)}
+.mcab{display:flex;align-items:center;gap:10px;padding:14px 16px 10px}
+.mcab .tag{position:static}
+.mcab span.m{color:var(--muted);font-size:13px}
+.x{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);font-size:24px;line-height:1;cursor:pointer;color:var(--ink)}
+.player{background:#000;margin:0 16px;border-radius:12px;overflow:hidden;aspect-ratio:16/9}
+.player.vert{aspect-ratio:9/16;width:min(100% - 32px,calc(62vh * 9 / 16));margin:0 auto}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.info{padding:14px 18px 20px;display:grid;gap:14px}
+.info h2{margin:0;font-size:19px;line-height:1.3;font-weight:600}
+.num{margin:4px 0 0;font-size:13.5px;color:var(--muted)}.num b{color:var(--ink)}.num em{font-style:normal;color:var(--wine);font-weight:600}
+.bloco{background:var(--gold-soft);border-radius:12px;padding:12px 14px}
+.bloco h3{margin:0;font-size:12.5px;font-weight:600;color:var(--gold);text-transform:none}
+.bloco p{margin:6px 0 0;font-size:14.5px;line-height:1.5}
+.bloco p small{color:var(--muted)}
+.abre{background:var(--bg)}
+.abre blockquote{margin:6px 0 0;font-size:15px;line-height:1.6;font-style:italic}
+.yt{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="topo"><span class="marca">Broli · YouTube · cerâmica fria</span><a class="voltar" href="https://claude.ai/artifact/VzTVY6wCLHvSTMd6b6JLL1#youtube-broli">‹ Voltar ao painel</a></div>
+  <h1>Referências do canal Broli</h1>
+  <p class="sub">Toque no vídeo para assistir aqui mesmo. Embaixo do player está o que copiar de cada um e como ele começa.</p>
+  <nav id="abas" aria-label="Grupos de vídeos"></nav>
+</div></header>
+<main class="wrap" id="lista"><p class="intro">Carregando…</p></main>
+<dialog id="dlg" aria-label="Vídeo de referência"></dialog>
+<script src="dados.js"></script>
+<script>
+{
+  const D = window.REF_BROLI, $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const k = n => n >= 1e6 ? (n / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mi' : n >= 1e3 ? Math.round(n / 1e3) + ' mil' : String(n);
+  const dur = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  const curto = v => v.duracaoS <= 180;
+  const dia = d => new Date(d + 'T12:00').toLocaleDateString('pt-BR', { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\./g, '');
+  const pub = d => new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric' }).replace('.', '');
+  const vezes = v => v.inscritos ? v.views / v.inscritos : 0;
+  const ABAS = [['plano', 'No calendário'], ...D.grupos.map(g => [g.id, g.titulo])];
+  let aba = 'plano';
+
+  const card = (id, pega) => { const v = D.videos[id]; if (!v) return ''; const x = vezes(v);
+    return `<button class="card" data-v="${esc(id)}"><div class="capa"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="tag ${curto(v) ? 's' : ''}">${curto(v) ? 'Short' : 'Longo'} · ${dur(v.duracaoS)}</span>${x >= 5 ? `<span class="vx">${Math.round(x)}×</span>` : ''}</div>
+      <div class="corpo"><b>${esc(v.titulo)}</b><small>${esc(k(v.views))} views · ${esc(v.canal)}</small>${pega ? `<span class="pega">${esc(pega)}</span>` : ''}</div></button>`; };
+
+  function lista() {
+    $('abas').innerHTML = ABAS.map(([id, t]) => `<button data-aba="${id}" aria-pressed="${id === aba}">${esc(t)}</button>`).join('');
+    const el = $('lista');
+    if (aba === 'plano') {
+      const porDia = {};
+      Object.entries(D.usos).forEach(([id, us]) => us.forEach(u => (porDia[u.data] = porDia[u.data] || []).push({ id, ...u })));
+      el.innerHTML = `<p class="intro">Os vídeos de referência na ordem do plano de 30 dias. Em cada um está o que copiar para o seu vídeo daquele dia.</p>` +
+        Object.keys(porDia).sort().map(d => `<h2 class="dia">${esc(dia(d))} <small>${porDia[d].map(u => esc((u.tipo === 'longo' ? 'Longo: ' : 'Short: ') + u.titulo)).filter((t, i, a) => a.indexOf(t) === i).join(' · ')}</small></h2>
+          <div class="grade">${porDia[d].map(u => card(u.id, u.pegar)).join('')}</div>`).join('');
+    } else {
+      const g = D.grupos.find(x => x.id === aba);
+      el.innerHTML = `<p class="intro">${esc(g.sub)}</p><div class="grade">${g.videos.map(id => card(id)).join('')}</div>`;
+    }
+  }
+
+  function abrir(id) {
+    const v = D.videos[id]; if (!v) return;
+    const d = $('dlg'), x = vezes(v), us = D.usos[id] || [], abre = D.aberturas[id];
+    d.innerHTML = `<div class="mcab"><span class="tag ${curto(v) ? 's' : ''}">${curto(v) ? 'Short' : 'Vídeo longo'} · ${dur(v.duracaoS)}</span><span class="m">Vídeo de referência</span><button class="x" data-fechar aria-label="Fechar">×</button></div>
+      <div class="player ${curto(v) ? 'vert' : ''}"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1&modestbranding=1" title="${esc(v.titulo)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="info"><div><h2>${esc(v.titulo)}</h2><p class="num"><b>${esc(k(v.views))}</b> views · ${esc(v.canal)} · ${esc(k(v.inscritos))} inscritos · ${esc(pub(v.publicado))}${x >= 5 ? ` · <em>${Math.round(x)}× mais views que inscritos</em>` : ''}</p></div>
+      ${us.length ? `<div class="bloco"><h3>O que pegar deste vídeo</h3>${us.map(u => `<p>${esc(u.pegar)} <small>· seu ${u.tipo === 'longo' ? 'vídeo longo' : 'Short'} de ${esc(dia(u.data))}: ${esc(u.titulo)}</small></p>`).join('')}</div>` : ''}
+      ${abre ? `<div class="bloco abre"><h3>Como ele começa (primeiros segundos, pelas legendas do YouTube)</h3><blockquote>${esc(abre)}</blockquote></div>` : ''}
+      <a class="yt" href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Abrir no YouTube ↗</a></div>`;
+    if (!d.open) d.showModal();
+    if (location.hash !== '#v=' + id) history.replaceState(null, '', '#v=' + id);
+  }
+  function fechar() { const d = $('dlg'); if (d.open) d.close(); }
+
+  $('abas').addEventListener('click', e => { const b = e.target.closest('[data-aba]'); if (b) { aba = b.dataset.aba; lista(); } });
+  $('lista').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) abrir(b.dataset.v); });
+  $('dlg').addEventListener('click', e => { if (e.target.id === 'dlg' || e.target.closest('[data-fechar]')) fechar(); });
+  // Ao fechar, tira o player da página para o som parar.
+  $('dlg').addEventListener('close', () => { $('dlg').innerHTML = ''; history.replaceState(null, '', location.pathname + location.search); });
+  const doHash = () => { const m = location.hash.match(/^#v=([\w-]{6,20})$/); if (m) abrir(m[1]); };
+  addEventListener('hashchange', doHash);
+  lista(); doHash();
+}
+</script>
+</body>
+</html>
